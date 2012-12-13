@@ -3,13 +3,16 @@ Welkom op de wiki van de PDOKKaart
 Wat gaan we doen de komende tijd:
 
 * fixen #145
+* bij geen title of description ook geen lege popup
+* pdok loket verwijzingen overal verwijderen (v1.0 en master)
+* #48 Coordinaten op de kaart tonen als optie (boven attribution)
 * getfeatureinfo control inbouwen voor ALLEEN de wmsurl laag
 * GeocoderSearch-control in de api.html opnemen (optie) #69
 * print css ?
-* pdok loket verwijzingen overal verwijderen (v1.0 en master)
 * thema site (verkeer/imgeo??)
 * voorbeeld met een soort download service (gezipped?)
 * kml opslag service
-* bij geen title of description ook geen lege popup
-* #48 Coordinaten op de kaart tonen als optie (boven attribution)
 * exporteren van kml
+* inlezen van kml van lokale schijf
+* kml format ook styling laten 'writen' http://trac.osgeo.org/openlayers/ticket/2409
+
