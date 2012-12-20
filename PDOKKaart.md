@@ -3,7 +3,6 @@ Welkom op de wiki van de PDOKKaart
 Wat gaan we doen de komende tijd:
 
 * bij geen title of description ook geen lege popup
-* #48 Coordinaten op de kaart tonen als optie (boven attribution)
 * getfeatureinfo control inbouwen voor ALLEEN de wmsurl laag
 * GeocoderSearch-control in de api.html opnemen (optie) #69
 * print css ?
@@ -17,3 +16,4 @@ Wat gaan we doen de komende tijd:
 Gedaan:
 X fixen #145
 X pdok loket verwijzingen overal verwijderen (v1.0 en master)
+X #48 Coordinaten op de kaart tonen als optie (boven attribution) --> het is onder de schaalbalk geworden
