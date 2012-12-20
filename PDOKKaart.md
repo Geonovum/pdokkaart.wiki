@@ -4,7 +4,6 @@ Wat gaan we doen de komende tijd:
 
 * fixen #145
 * bij geen title of description ook geen lege popup
-* pdok loket verwijzingen overal verwijderen (v1.0 en master)
 * #48 Coordinaten op de kaart tonen als optie (boven attribution)
 * getfeatureinfo control inbouwen voor ALLEEN de wmsurl laag
 * GeocoderSearch-control in de api.html opnemen (optie) #69
@@ -16,3 +15,5 @@ Wat gaan we doen de komende tijd:
 * inlezen van kml van lokale schijf
 * kml format ook styling laten 'writen' http://trac.osgeo.org/openlayers/ticket/2409
 
+Gedaan:
+X pdok loket verwijzingen overal verwijderen (v1.0 en master)
