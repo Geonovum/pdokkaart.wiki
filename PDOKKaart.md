@@ -2,7 +2,6 @@ Welkom op de wiki van de PDOKKaart
 
 Wat gaan we doen de komende tijd:
 
-* URL van bestaande 'kaart' invoeren om deze aan te passen
 * bij geen title of description ook geen lege popup
 * getfeatureinfo control inbouwen voor ALLEEN de wmsurl laag
 * getfeatureinfo GML op laten vragen
@@ -16,6 +15,7 @@ Wat gaan we doen de komende tijd:
 * inlezen van kml van lokale schijf
 
 Gedaan:  
+X URL van bestaande 'kaart' invoeren om deze aan te passen  
 X fixen #145  
 X pdok loket verwijzingen overal verwijderen (v1.0 en master)  
 X #48 Coordinaten op de kaart tonen als optie (boven attribution) --> het is onder de schaalbalk geworden  
