@@ -4,7 +4,9 @@ Wat gaan we doen de komende tijd:
 
 * bij geen title of description ook geen lege popup
 * getfeatureinfo control inbouwen voor ALLEEN de wmsurl laag
+* getfeatureinfo GML op laten vragen
 * GeocoderSearch-control in de api.html opnemen (optie) #69
+* indien geladen KML gewijzigd wordt en hier een punt in gezet wordt, moet dit punt niet via de URL gebruikt worden als parameter, maar in de KML opgenomen worden
 * print css ?
 * thema site (verkeer/imgeo??)
 * kml opslag service
