@@ -7,6 +7,7 @@ Wat gaan we doen de komende tijd:
 * getfeatureinfo GML op laten vragen
 * GeocoderSearch-control in de api.html opnemen (optie) #69
 * indien geladen KML gewijzigd wordt en hier een punt in gezet wordt, moet dit punt niet via de URL gebruikt worden als parameter, maar in de KML opgenomen worden
+* PDOKKaart WGS84, Pseudo Mercator en ETRS89 laten ondersteunen. Dit betekent wel een andere ondergrond (bv OSM)
 * print css ?
 * thema site (verkeer/imgeo??)
 * kml opslag service
